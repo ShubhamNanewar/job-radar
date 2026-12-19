@@ -1,6 +1,6 @@
 # Job Radar — 2026-12-19
 
-4 matching roles open · 2 new since last run
+5 matching roles open · 1 new since last run
 
 ## Amsterdam / Netherlands (3)
 
@@ -17,10 +17,14 @@
   apply: https://job-boards.greenhouse.io/fiveringsllc/jobs/5344213008
   requirements: &lt;div class=&quot;content-intro&quot;&gt;&lt;p id=&quot;isPasted&quot;&gt;&lt;span style=&quot;font-family: verdana, geneva, sans-serif;&quot;&gt;&lt;strong&gt;About Five Rings&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p id=&quot;isPasted&quot;&gt;&lt;span style=&quot;font-family: verdana, geneva,
 
-## Elsewhere in EU (1)
+## Elsewhere in EU (2)
 
 - **Campus Full Time 2027 - Quantitative Trader - London** — Five Rings  
   London · EU (verify sponsorship) · fit 50/100 · check · trading  
   apply: https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008
   requirements: &lt;div class=&quot;content-intro&quot;&gt;&lt;p id=&quot;isPasted&quot;&gt;&lt;span style=&quot;font-family: verdana, geneva, sans-serif;&quot;&gt;&lt;strong&gt;About Five Rings&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p id=&quot;isPasted&quot;&gt;&lt;span style=&quot;font-family: verdana, geneva,
+- **Digital Risk Analyst - Cybersecurity (f/m/d)** — Decathlontechnology  
+  Lille, Upline, Nord; Paris, Paris · EU (verify sponsorship) · fit 40/100 · check · risk  
+  apply: https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-risk-analyst-cybersecurity-lille-upline-nord-paris-paris-338715
+  requirements: &lt;p&gt;Chez Decathlon, le digital est au cœur de notre quotidien : des milliers de points de contact physiques et digitaux, un réseau mondial de partenaires mais aussi des produits développés sur mesure par nos équipes. Face à l&#39;intensification des cybermenaces, notre équipe&amp;nbsp;&lt;stron
 
