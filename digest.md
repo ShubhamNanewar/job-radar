@@ -1,6 +1,6 @@
-# Job Radar — 2026-12-19
+# Job Radar — 2026-12-20
 
-5 matching roles open · 1 new since last run
+5 matching roles open · 0 new since last run
 
 ## Amsterdam / Netherlands (3)
 
