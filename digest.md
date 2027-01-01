@@ -1,4 +1,4 @@
-# Job Radar — 2026-12-31
+# Job Radar — 2027-01-01
 
 2 matching roles open · 0 new since last run
 
